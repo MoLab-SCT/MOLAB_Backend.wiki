@@ -8,6 +8,9 @@
 **2) Express nodeJs 사용법**
 * [Express res.json과 res.send 비교](https://haeguri.github.io/2018/12/30/compare-response-json-send-func/)
 
+**3) aws RDS 연동하는 법**
+* [React로 블로그 만들기 04 : RDS(Mysql) 연동](http://blog.naver.com/sejun3278/221569678512)
+
 # 오류
 
 1) sequelize 관련 오류
