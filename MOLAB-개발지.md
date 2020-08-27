@@ -9,8 +9,8 @@
 * [Express res.json과 res.send 비교](https://haeguri.github.io/2018/12/30/compare-response-json-send-func/)
 
 **3) aws RDS 연동하는 법**
-* [aws rds 설정 및 원격 접속] (https://solt.tistory.com/61)
->> 데이터베이스 보안 그룹 설정에서 '퍼블릭엑세스 가능성' 부분에 '예'로 체크해주세요.
+* [aws rds 설정 및 원격 접속](https://solt.tistory.com/61)
+> 데이터베이스 보안 그룹 설정에서 '퍼블릭엑세스 가능성' 부분에 '예'로 체크해주세요.
 
 # 오류
 
